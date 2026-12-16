@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lane Change NYC — Networking for Career Pivots in Tech</title>
+  <meta name="description" content="Lane Change NYC is a matched networking night for people making career pivots into, out of, and within tech. Not only engineers — tell us where you're headed and we match you before you walk in.">
+  <meta name="theme-color" content="#3a3a3f">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Lane Change NYC — Networking for Career Pivots in Tech">
+  <meta property="og:description" content="A matched networking night in New York City for people making career pivots into, out of, and within tech.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Lane Change NYC">
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:alt" content="Lane Change NYC wordmark. Networking for career pivots. Matched networking night, Wednesday, January 27.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lane Change NYC — Networking for Career Pivots in Tech">
+  <meta name="twitter:description" content="A matched networking night in New York City for people making career pivots into, out of, and within tech.">
+  <meta name="twitter:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/logo.png" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* ============================================================
+       EDIT EVENT DETAILS HERE
+       Date, time, venue, price, tickets, agenda, and the form link.
+       The page copies these into the hero, FAQ, footer, and links.
+       Logos: replace assets/logo.png (full wordmark) or assets/mark.png
+       (simple LC mark). Change the paths below only if you rename them.
+       ============================================================ */
+    window.SITE = {
+      logo: "assets/logo.png",
+      mark: "assets/mark.png",
+      formUrl: "https://form.jotform.com/263486184692066",
+      lumaUrl: "",
+      event: {
+        weekday: "Wed",
+        date: "Jan 27",
+        time: "6:00 PM",
+        venue: "Venue announced soon",
+        startISO: "2027-01-27T18:00:00-05:00",
+        endISO: "2027-01-27T21:00:00-05:00",
+        year: 2027
+      },
+      priceLow: "20",
+      priceHigh: "25",
+      priceAnswer: "Around $20–25, includes appetizers and your matches. Drinks are on your own.",
+      ticketsNote: "Tickets go live in early January.",
+      ticketsAnswer: "Early January. Join the list to hear first.",
+      agenda: [
+        { time: "6:00", datetime: "18:00", text: "Arrive, name tag, grab a drink" },
+        { time: "6:30", datetime: "18:30", text: "Welcome & how matching works" },
+        { time: "6:45", datetime: "18:45", text: "Matched conversations" },
+        { time: "7:30", datetime: "19:30", text: "2–3 short attendee pivot stories" },
+        { time: "7:50", datetime: "19:50", text: "Open networking" },
+        { time: "9:00", datetime: "21:00", text: "Wrap" }
+      ]
+    };
+  </script>
+  <script type="application/ld+json" id="event-jsonld">
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Lane Change NYC — Matched Networking Night",
+      "description": "A matched networking night for people making career pivots into, out of, and within tech.",
+      "startDate": "2027-01-27T18:00:00-05:00",
+      "endDate": "2027-01-27T21:00:00-05:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": {
+        "@type": "Place",
+        "name": "Venue announced soon",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "New York",
+          "addressRegion": "NY",
+          "addressCountry": "US"
+        }
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "20",
+        "highPrice": "25",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/PreOrder",
+        "url": "https://form.jotform.com/263486184692066"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Lane Change NYC"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <img src="assets/mark.png" data-mark alt="" width="34" height="36">
+      <span class="brand-name">Lane Change NYC</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#pivot">The pivot</a>
+      <a href="#how">How it works</a>
+      <a href="#night">The night</a>
+      <a href="#who">Who it's for</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small header-cta" data-form href="https://form.jotform.com/263486184692066" target="_blank" rel="noopener noreferrer">Join the list<span class="sr-only"> (opens in a new tab)</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="treads treads-top" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <h1>
+          <img class="hero-logo" data-logo src="assets/logo.png" width="1740" height="1154" alt="Lane Change NYC" fetchpriority="high">
+        </h1>
+        <p class="tagline">Networking for career <span class="accent">pivots</span> into, out of &amp; within <span class="accent">tech</span></p>
+        <p class="subline">Matched Networking Night</p>
+        <p class="event-line" data-bind="eventLine">Wed, Jan 27 · 6:00 PM · Venue announced soon</p>
+        <a class="btn" data-form href="https://form.jotform.com/263486184692066" target="_blank" rel="noopener noreferrer">Join the list<span class="sr-only"> (opens in a new tab)</span></a>
+        <p class="note" data-bind="ticketsNote">Tickets go live in early January.</p>
+      </div>
+      <div class="treads treads-bottom" aria-hidden="true"></div>
+    </section>
+
+    <section class="section hook" id="pivot">
+      <div class="wrap hook-grid">
+        <div>
+          <p class="eyebrow">The idea</p>
+          <h2>What's your pivot?</h2>
+        </div>
+        <div>
+          <p class="lead">Almost everyone is trying to move somewhere: into tech, out of tech, or across it. Engineers into product, marketers into growth, bankers into startups, teachers into UX. Lane Change NYC is a matched networking night for people mid-pivot — tell us where you're coming from and where you want to go, and we match you before you walk in.</p>
+          <ul class="shifts" aria-label="Where people are headed">
+            <li>Into tech</li>
+            <li>Out of tech</li>
+            <li>Within tech</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Three kinds of matches</h2>
+        <p class="lead intro">Tell us where you're coming from and where you want to go. We match you before you walk in.</p>
+        <div class="cards">
+          <article class="card">
+            <p class="pill">Guide</p>
+            <p>Someone already where you want to go.</p>
+          </article>
+          <article class="card">
+            <p class="pill">Swap</p>
+            <p>Someone whose path is the reverse of yours. Trade notes.</p>
+          </article>
+          <article class="card">
+            <p class="pill">Peer</p>
+            <p>Someone making the same move.</p>
+          </article>
+        </div>
+        <p class="match-note">Matches are emailed the day before. Name tags are color-coded by where you're headed.</p>
+      </div>
+    </section>
+
+    <section class="section night" id="night">
+      <div class="wrap">
+        <p class="eyebrow">The night</p>
+        <h2>How the evening runs</h2>
+        <ol class="agenda" data-agenda>
+          <li>
+            <time datetime="18:00">6:00</time>
+            <p>Arrive, name tag, grab a drink</p>
+          </li>
+          <li>
+            <time datetime="18:30">6:30</time>
+            <p>Welcome &amp; how matching works</p>
+          </li>
+          <li>
+            <time datetime="18:45">6:45</time>
+            <p>Matched conversations</p>
+          </li>
+          <li>
+            <time datetime="19:30">7:30</time>
+            <p>2–3 short attendee pivot stories</p>
+          </li>
+          <li>
+            <time datetime="19:50">7:50</time>
+            <p>Open networking</p>
+          </li>
+          <li>
+            <time datetime="21:00">9:00</time>
+            <p>Wrap</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section who" id="who">
+      <div class="wrap">
+        <p class="eyebrow">Who it's for</p>
+        <h2>Anyone changing direction</h2>
+        <p class="lead">Early career or ten years in — engineers, marketers, finance, consulting, nonprofit, educators, designers. You don't need to be technical. The room is capped around 40 people so matching stays personal. Shared appetizers included; cash bar.</p>
+        <ul class="roles" aria-label="Fields people come from">
+          <li>Engineers</li>
+          <li>Marketers</li>
+          <li>Finance</li>
+          <li>Consulting</li>
+          <li>Nonprofit</li>
+          <li>Educators</li>
+          <li>Designers</li>
+        </ul>
+        <ul class="facts">
+          <li>
+            <span class="fact-value">~40</span>
+            <span class="fact-label">people, so matching stays personal</span>
+          </li>
+          <li>
+            <span class="fact-value">Appetizers</span>
+            <span class="fact-label">shared, included</span>
+          </li>
+          <li>
+            <span class="fact-value">Cash bar</span>
+            <span class="fact-label">drinks are on your own</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="wrap">
+        <p class="eyebrow">FAQ</p>
+        <h2>Before you come</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Can I come alone? <span class="chev" aria-hidden="true"></span></summary>
+            <p>Yes. Most people do — that's what matches are for.</p>
+          </details>
+          <details>
+            <summary>Do I need to be in tech? <span class="chev" aria-hidden="true"></span></summary>
+            <p>No. You just need to be moving somewhere.</p>
+          </details>
+          <details>
+            <summary>What's the dress code? <span class="chev" aria-hidden="true"></span></summary>
+            <p>Come as you are after work.</p>
+          </details>
+          <details>
+            <summary>How much? <span class="chev" aria-hidden="true"></span></summary>
+            <p data-bind="priceAnswer">Around $20–25, includes appetizers and your matches. Drinks are on your own.</p>
+          </details>
+          <details>
+            <summary>When do tickets open? <span class="chev" aria-hidden="true"></span></summary>
+            <p data-bind="ticketsAnswer">Early January. Join the list to hear first.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <img class="footer-logo" data-logo src="assets/logo.png" width="1740" height="1154" alt="">
+      <p class="posse">Lane Change NYC — the Pivot Posse</p>
+      <a class="btn" data-form href="https://form.jotform.com/263486184692066" target="_blank" rel="noopener noreferrer">Join the list<span class="sr-only"> (opens in a new tab)</span></a>
+      <p class="fine" data-bind="copyright">© 2027 Lane Change NYC</p>
+      <!--
+        Social links — uncomment and fill in when they exist.
+        <nav class="social" aria-label="Social">
+          <a href="">Instagram</a>
+          <a href="">Luma</a>
+          <a href="">LinkedIn</a>
+        </nav>
+      -->
+    </div>
+  </footer>
+
+  <div class="mobile-cta is-hidden">
+    <a class="btn" data-form href="https://form.jotform.com/263486184692066" target="_blank" rel="noopener noreferrer">Join the list<span class="sr-only"> (opens in a new tab)</span></a>
+  </div>
+
+  <script>
+    (function () {
+      var site = window.SITE;
+      if (!site) return;
+
+      function text(name, value) {
+        if (value == null) return;
+        document.querySelectorAll('[data-bind="' + name + '"]').forEach(function (el) {
+          el.textContent = value;
+        });
+      }
+
+      var eventLine = site.event.weekday + ", " + site.event.date + " · " + site.event.time;
+      if (site.event.venue) eventLine += " · " + site.event.venue;
+      text("eventLine", eventLine);
+      text("ticketsNote", site.ticketsNote);
+      text("priceAnswer", site.priceAnswer);
+      text("ticketsAnswer", site.ticketsAnswer);
+      text("copyright", "© " + site.event.year + " Lane Change NYC");
+
+      function swapSrc(attr, src) {
+        if (!src) return;
+        document.querySelectorAll("[" + attr + "]").forEach(function (img) {
+          if (img.getAttribute("src") !== src) img.src = src;
+        });
+      }
+      swapSrc("data-logo", site.logo);
+      swapSrc("data-mark", site.mark);
+
+      if (typeof site.formUrl === "string" && /^https:\/\//i.test(site.formUrl)) {
+        document.querySelectorAll("[data-form]").forEach(function (link) {
+          link.href = site.formUrl;
+        });
+      }
+
+      var list = document.querySelector("[data-agenda]");
+      if (list && Array.isArray(site.agenda)) {
+        list.replaceChildren();
+        site.agenda.forEach(function (item) {
+          var li = document.createElement("li");
+          var time = document.createElement("time");
+          time.dateTime = item.datetime;
+          time.textContent = item.time;
+          var p = document.createElement("p");
+          p.textContent = item.text;
+          li.append(time, p);
+          list.append(li);
+        });
+      }
+
+      var ldEl = document.getElementById("event-jsonld");
+      if (ldEl) {
+        ldEl.textContent = JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Event",
+          name: "Lane Change NYC — Matched Networking Night",
+          description: "A matched networking night for people making career pivots into, out of, and within tech.",
+          startDate: site.event.startISO,
+          endDate: site.event.endISO,
+          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+          eventStatus: "https://schema.org/EventScheduled",
+          location: {
+            "@type": "Place",
+            name: site.event.venue,
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: "New York",
+              addressRegion: "NY",
+              addressCountry: "US"
+            }
+          },
+          offers: {
+            "@type": "AggregateOffer",
+            lowPrice: site.priceLow,
+            highPrice: site.priceHigh,
+            priceCurrency: "USD",
+            availability: "https://schema.org/PreOrder",
+            url: site.formUrl
+          },
+          organizer: {
+            "@type": "Organization",
+            name: "Lane Change NYC"
+          }
+        });
+      }
+
+      var bar = document.querySelector(".mobile-cta");
+      var footer = document.querySelector(".site-footer");
+      var heroCta = document.querySelector(".hero .btn");
+      if (bar && footer && heroCta && "IntersectionObserver" in window) {
+        var hideFor = { hero: true, footer: false };
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.target === heroCta) hideFor.hero = entry.isIntersecting;
+            if (entry.target === footer) hideFor.footer = entry.isIntersecting;
+          });
+          bar.classList.toggle("is-hidden", hideFor.hero || hideFor.footer);
+        }, { threshold: 0.35 }).observe(heroCta);
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            hideFor.footer = entry.isIntersecting;
+            bar.classList.toggle("is-hidden", hideFor.hero || hideFor.footer);
+          });
+        }, { threshold: 0.2 }).observe(footer);
+      }
+    })();
+  </script>
+</body>
+</html>
